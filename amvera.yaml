@@ -1,0 +1,8 @@
+meta:
+  environment: python
+  toolVersion: "3.11"
+build:
+  firstBuildLong: true
+run:
+  persistenceMount: /data
+  command: python bot.py
